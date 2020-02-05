@@ -1,0 +1,57 @@
+[[Datei:MelaTAMP map.png|400px|miniatur|Locations of the project languages]]
+This wiki is a developing collection of interpretations and contexts that need to be differentiated in definitions of TAMP markers of the seven project languages from Vanuatu and Papua New Guinea. It also contains information on the various languages and corpora we are working on.
+
+==Categories==
+===Main categories===
+The superordinate categories we investigate are the following:
+
+*[[Clause types]]
+*[[Temporal reference]]
+*[[Event structure]]
+*[[Modal domain]]
+*[[Polarity]]
+*[[Genre]]
+
+===Other categories and phenomena===
+We are also interested in:
+*[[Quantifiers]]
+*[[Serial verb constructions]]
+*[[Pluractionality]]
+
+==Tagset==
+[[Tagset]]
+
+[[Queries]]
+
+==Task list==
+
+Here is a description of the various steps we need to take to reach our goals.
+[[Task list]]
+
+==Languages==
+
+The following sites collect information on the languages and associated corpora we are working with:
+
+*[[South Efate]]
+*[[Saliba/Logea]]
+*[[Mavea]]
+*[[Daakaka]]
+*[[Dalkalaen]]
+*[[Daakie]]
+*[[North Ambrym]]
+
+==Data==
+
+The following sites collect data-related information, i.e., data collection, processing and management information:
+
+*[[Primary data repository]]
+*[[Unified file structure]]
+
+==Elicitation materials==
+Based on the gaps in the corpora that we have diagnosed during the first rounds of tagging, we select and create certain elicitation materials to help us generate new relevant recordings during fieldwork.
+These are documented on the page about [[Elicitation materials]].
+
+== Points for discussion ==
+
+*[[Open questions]]
+*[[Tag set problems]]
